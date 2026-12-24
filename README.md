@@ -427,6 +427,7 @@
           <button class="tab-btn" data-target="web-master" role="tab">Web Master</button>
           <button class="tab-btn" data-target="community-manager" role="tab">Community Manager</button>
           <button class="tab-btn" data-target="marketing-digital" role="tab">Marketing Digital</button>
+          <button class="tab-btn" data-target="business-administration" role="tab">Business Administration</button>
         </div>
 
         <div id="ai-enablement" class="role-panel active">
@@ -856,6 +857,90 @@
         </div>
       </div>
     </section>
+
+    <div id="business-administration" class="role-panel">
+          <h3>Business Administration</h3>
+          <div class="role-grid">
+            <div class="role-item">
+              <h4>1. Planificación Estratégica</h4>
+              <ul>
+                <li>Desarrollo de planes estratégicos a largo plazo.</li>
+                <li>Definición de la misión, visión y objetivos de la empresa.</li>
+                <li>Análisis del entorno empresarial y la competencia.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>2. Gestión Financiera</h4>
+              <ul>
+                <li>Elaboración y gestión de presupuestos.</li>
+                <li>Análisis financiero y control de costos.</li>
+                <li>Gestión de inversiones y financiación.</li>
+                <li>Supervisión de la contabilidad y preparación de informes financieros.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>3. Recursos Humanos</h4>
+              <ul>
+                <li>Reclutamiento, selección y capacitación de personal.</li>
+                <li>Desarrollo de políticas y procedimientos de recursos humanos.</li>
+                <li>Evaluación del desempeño y desarrollo profesional de los empleados.</li>
+                <li>Gestión de nóminas y beneficios.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>4. Operaciones y Logística</h4>
+              <ul>
+                <li>Optimización de procesos y gestión.</li>
+                <li>Implementación de sistemas de control de calidad.</li>
+                <li>Gestión de inventarios y almacenes.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>5. Marketing y Ventas</h4>
+              <ul>
+                <li>Desarrollo e implementación de estrategias de marketing.</li>
+                <li>Gestión de campañas de publicidad y promoción.</li>
+                <li>Supervisión del equipo de ventas y establecimiento de metas de ventas.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>6. Tecnología de la Información</h4>
+              <ul>
+                <li>Gestión de sistemas de información y tecnología.</li>
+                <li>Implementación de software y herramientas tecnológicas.</li>
+                <li>Supervisión de la seguridad de la información y protección de datos.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>7. Gestión de Proyectos</h4>
+              <ul>
+                <li>Planificación, ejecución y supervisión de proyectos empresariales.</li>
+                <li>Monitoreo del progreso y ajuste de estrategias según sea necesario.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>8. Relaciones Públicas y Comunicación</h4>
+              <ul>
+                <li>Desarrollo de estrategias de comunicación interna y externa.</li>
+                <li>Gestión de la imagen corporativa y relaciones con los medios.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>9. Responsabilidad Social Corporativa (RSC)</h4>
+              <ul>
+                <li>Desarrollo e implementación de políticas de RSC.</li>
+                <li>Gestión de iniciativas de sostenibilidad y impacto social.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>10. Asesoría y Consultoría</h4>
+              <ul>
+                <li>Asesoramiento en la toma de decisiones estratégicas.</li>
+                <li>Consultoría en áreas específicas.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
 
     <section id="experiencia">
       <div class="container">
