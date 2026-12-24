@@ -426,8 +426,8 @@
           <button class="tab-btn" data-target="web-designer" role="tab">Web Designer</button>
           <button class="tab-btn" data-target="web-master" role="tab">Web Master</button>
           <button class="tab-btn" data-target="community-manager" role="tab">Community Manager</button>
-          <button class="tab-btn" data-target="marketing-digital" role="tab">Marketing Digital</button>
           <button class="tab-btn" data-target="business-administration" role="tab">Business Administration</button>
+          <button class="tab-btn" data-target="marketing-digital" role="tab">Marketing Digital</button>
         </div>
 
         <div id="ai-enablement" class="role-panel active">
@@ -786,79 +786,7 @@
           </div>
         </div>
 
-        <div id="marketing-digital" class="role-panel">
-          <h3>Marketing Digital</h3>
-          <div class="role-grid">
-            <div class="role-item">
-              <h4>1. Desarrollo de Estrategias de Marketing Digital</h4>
-              <ul>
-                <li>Creación de planes de marketing digital.</li>
-                <li>Identificación de audiencia objetivo y segmentación de mercado.</li>
-                <li>Análisis de la competencia y establecimiento de posicionamiento digital.</li>
-              </ul>
-            </div>
-            <div class="role-item">
-              <h4>2. Gestión de Campañas Publicitarias Online</h4>
-              <ul>
-                <li>Planificación y ejecución de campañas de publicidad en las diferentes plataformas digitales.</li>
-                <li>Optimización de campañas en tiempo real para maximizar el retorno de inversión (ROI).</li>
-              </ul>
-            </div>
-            <div class="role-item">
-              <h4>3. Marketing de Contenidos</h4>
-              <ul>
-                <li>Creación y gestión de contenido relevante y de alta calidad.</li>
-                <li>Desarrollo de estrategias de marketing de contenido para atraer y retener a la audiencia.</li>
-              </ul>
-            </div>
-            <div class="role-item">
-              <h4>4. Analítica y Reportes</h4>
-              <ul>
-                <li>Uso de herramientas de analítica para medir el rendimiento de las campañas.</li>
-                <li>Análisis de datos para tomar decisiones basadas en información y ajustar estrategias.</li>
-              </ul>
-            </div>
-            <div class="role-item">
-              <h4>5. Gestión de eCommerce</h4>
-              <ul>
-                <li>Optimización de tiendas online.</li>
-                <li>Configuración y gestión de pasarelas de pago y procesos de checkout.</li>
-              </ul>
-            </div>
-            <div class="role-item">
-              <h4>6. Marketing de Influencers</h4>
-              <ul>
-                <li>Gestión de campañas de marketing con influencers.</li>
-                <li>Evaluación del impacto y retorno de inversión de las colaboraciones con influencers.</li>
-              </ul>
-            </div>
-            <div class="role-item">
-              <h4>7. Marketing de Afiliación</h4>
-              <ul>
-                <li>Desarrollo y gestión de programas de afiliados.</li>
-                <li>Monitoreo del rendimiento de los afiliados y ajuste de estrategias.</li>
-              </ul>
-            </div>
-            <div class="role-item">
-              <h4>8. Gestión de Reputación Online</h4>
-              <ul>
-                <li>Monitoreo y gestión de la reputación de la marca en línea.</li>
-                <li>Respuesta a comentarios y reseñas en diversas plataformas.</li>
-              </ul>
-            </div>
-            <div class="role-item">
-              <h4>9. Formación y Capacitación</h4>
-              <ul>
-                <li>Capacitación del equipo sobre herramientas y estrategias de marketing digital.</li>
-                <li>Mantener al equipo actualizado sobre las últimas tendencias y tecnologías en marketing digital.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div id="business-administration" class="role-panel">
+            <div id="business-administration" class="role-panel">
           <h3>Business Administration</h3>
           <div class="role-grid">
             <div class="role-item">
@@ -941,6 +869,78 @@
             </div>
           </div>
         </div>
+
+        <div id="marketing-digital" class="role-panel">
+          <h3>Marketing Digital</h3>
+          <div class="role-grid">
+            <div class="role-item">
+              <h4>1. Desarrollo de Estrategias de Marketing Digital</h4>
+              <ul>
+                <li>Creación de planes de marketing digital.</li>
+                <li>Identificación de audiencia objetivo y segmentación de mercado.</li>
+                <li>Análisis de la competencia y establecimiento de posicionamiento digital.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>2. Gestión de Campañas Publicitarias Online</h4>
+              <ul>
+                <li>Planificación y ejecución de campañas de publicidad en las diferentes plataformas digitales.</li>
+                <li>Optimización de campañas en tiempo real para maximizar el retorno de inversión (ROI).</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>3. Marketing de Contenidos</h4>
+              <ul>
+                <li>Creación y gestión de contenido relevante y de alta calidad.</li>
+                <li>Desarrollo de estrategias de marketing de contenido para atraer y retener a la audiencia.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>4. Analítica y Reportes</h4>
+              <ul>
+                <li>Uso de herramientas de analítica para medir el rendimiento de las campañas.</li>
+                <li>Análisis de datos para tomar decisiones basadas en información y ajustar estrategias.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>5. Gestión de eCommerce</h4>
+              <ul>
+                <li>Optimización de tiendas online.</li>
+                <li>Configuración y gestión de pasarelas de pago y procesos de checkout.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>6. Marketing de Influencers</h4>
+              <ul>
+                <li>Gestión de campañas de marketing con influencers.</li>
+                <li>Evaluación del impacto y retorno de inversión de las colaboraciones con influencers.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>7. Marketing de Afiliación</h4>
+              <ul>
+                <li>Desarrollo y gestión de programas de afiliados.</li>
+                <li>Monitoreo del rendimiento de los afiliados y ajuste de estrategias.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>8. Gestión de Reputación Online</h4>
+              <ul>
+                <li>Monitoreo y gestión de la reputación de la marca en línea.</li>
+                <li>Respuesta a comentarios y reseñas en diversas plataformas.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>9. Formación y Capacitación</h4>
+              <ul>
+                <li>Capacitación del equipo sobre herramientas y estrategias de marketing digital.</li>
+                <li>Mantener al equipo actualizado sobre las últimas tendencias y tecnologías en marketing digital.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section id="experiencia">
       <div class="container">
